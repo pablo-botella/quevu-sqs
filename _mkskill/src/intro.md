@@ -6,6 +6,8 @@ mkskill:
 
 # quevu-sqs
 
+Sends a log to an Amazon SQS queue, or reads a queue into a log.
+
 Amazon SQS as [quevu](https://github.com/pablo-botella/quevu) components,
 in both directions.
 
